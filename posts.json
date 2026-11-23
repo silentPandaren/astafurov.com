@@ -1,5 +1,17 @@
 [
   {
+    "id": 108,
+    "url": "https://t.me/mindventure/108",
+    "date": "2026-11-23",
+    "title": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+  },
+  {
+    "id": 107,
+    "url": "https://t.me/mindventure/107",
+    "date": "2026-11-23",
+    "title": "Волевые решения, или рефлексия после сложного релиза"
+  },
+  {
     "id": 105,
     "url": "https://t.me/mindventure/105",
     "date": "2026-10-28",
@@ -16,17 +28,5 @@
     "url": "https://t.me/mindventure/102",
     "date": "2026-09-02",
     "title": "Профессии AI-бума, 2 часть: Forward Deployed Engineer"
-  },
-  {
-    "id": 101,
-    "url": "https://t.me/mindventure/101",
-    "date": "2026-08-30",
-    "title": "Кстати, нас уже больше 100!"
-  },
-  {
-    "id": 100,
-    "url": "https://t.me/mindventure/100",
-    "date": "2026-08-29",
-    "title": "Прототипирование вырастает в отдельную роль"
   }
 ]
