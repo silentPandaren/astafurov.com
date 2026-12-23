@@ -1,5 +1,11 @@
 [
   {
+    "id": 109,
+    "url": "https://t.me/mindventure/109",
+    "date": "2026-12-23",
+    "title": "🏄 Итоги 2026 · @mindventure"
+  },
+  {
     "id": 108,
     "url": "https://t.me/mindventure/108",
     "date": "2026-11-23",
@@ -22,11 +28,5 @@
     "url": "https://t.me/mindventure/104",
     "date": "2026-09-12",
     "title": "Профессии AI-бума, 3 часть: промпт-инженер"
-  },
-  {
-    "id": 102,
-    "url": "https://t.me/mindventure/102",
-    "date": "2026-09-02",
-    "title": "Профессии AI-бума, 2 часть: Forward Deployed Engineer"
   }
 ]
